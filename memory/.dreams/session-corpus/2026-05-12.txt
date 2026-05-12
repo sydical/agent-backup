@@ -1,0 +1,2 @@
+[main/sessions/3cb2985f-98a7-42f6-98eb-7a1c09f0451c.jsonl#L110] User: [message_id: om_x100b6f149fc7a0a4b10cb3ac7e39f22] 檀勤忠: 给出成本优化方案
+[main/sessions/3cb2985f-98a7-42f6-98eb-7a1c09f0451c.jsonl#L111] Assistant: 好的，从以下几个维度给出成本优化方案： --- ## 一、技术层优化 ### 1. 模型调用策略——智能路由 **原则：小模型干轻活，大模型干重活** | 任务类型 | 推荐模型 | 成本参考 | |----------|----------|----------| | 日常对话/人设记忆 | GPT-4o-mini / Qwen-turbo | $0.1/1M tokens | | 内容创意生成 | Claude Haiku / Qwen-plus | $0.5/1M tokens | | 语音克隆/音色生成 | MiniMax（

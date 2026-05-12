@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600">
+  <style>
+    text { font-family: "Helvetica Neue", Helvetica, Arial, "PingFang SC", "Microsoft YaHei", "Microsoft JhengHei", "SimHei", sans-serif; }
+  </style>
+  <defs>
+    <marker id="arrow-blue" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2563eb"/>
+    </marker>
+    <marker id="arrow-green" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#16a34a"/>
+    </marker>
+    <marker id="arrow-purple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#9333ea"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#ea580c"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-color="#00000020"/>
+    </filter>
+  </defs>
+  <rect width="960" height="600" fill="#ffffff"/>
+  <text x="480" y="42" text-anchor="middle" font-size="18" font-weight="600" fill="#111827">RAG 检索增强生成架构</text>
+  <rect x="360" y="65" width="240" height="55" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="480" y="88" text-anchor="middle" font-size="13" fill="#1d4ed8" font-weight="600">User Query</text>
+  <text x="480" y="105" text-anchor="middle" font-size="11" fill="#6b7280">用户问题 / 自然语言查询</text>
+  <path d="M 480 120 L 480 155" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#arrow-blue)"/>
+  <rect x="360" y="160" width="240" height="60" rx="8" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="480" y="183" text-anchor="middle" font-size="13" fill="#15803d" font-weight="600">Embedding Model</text>
+  <text x="480" y="200" text-anchor="middle" font-size="11" fill="#6b7280">文本 → 向量编码</text>
+  <path d="M 480 220 L 480 268" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#arrow-blue)"/>
+  <rect x="300" y="273" width="360" height="90" rx="10" fill="#faf5ff" stroke="#c4b5fd" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="480" y="295" text-anchor="middle" font-size="13" fill="#6d28d9" font-weight="600">Vector Database</text>
+  <text x="480" y="312" text-anchor="middle" font-size="11" fill="#6b7280">向量数据库 (Pinecone / Weaviate / Chroma)</text>
+  <text x="480" y="330" text-anchor="middle" font-size="11" fill="#6b7280">语义相似度检索 → Top-K 文档</text>
+  <rect x="40" y="160" width="200" height="260" rx="10" fill="#fff7ed" stroke="#fed7aa" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="140" y="183" text-anchor="middle" font-size="13" fill="#c2410c" font-weight="600">Document Store</text>
+  <text x="140" y="200" text-anchor="middle" font-size="11" fill="#6b7280">知识库 / 文档存储</text>
+  <line x1="60" y1="215" x2="220" y2="215" stroke="#fed7aa" stroke-width="1"/>
+  <rect x="60" y="230" width="160" height="28" rx="4" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
+  <text x="140" y="247" text-anchor="middle" font-size="10" fill="#92400e">Document 1</text>
+  <rect x="60" y="270" width="160" height="28" rx="4" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
+  <text x="140" y="287" text-anchor="middle" font-size="10" fill="#92400e">Document 2</text>
+  <rect x="60" y="310" width="160" height="28" rx="4" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
+  <text x="140" y="327" text-anchor="middle" font-size="10" fill="#92400e">Document 3</text>
+  <rect x="60" y="350" width="160" height="28" rx="4" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
+  <text x="140" y="367" text-anchor="middle" font-size="10" fill="#92400e">Document 4</text>
+  <rect x="60" y="390" width="160" height="28" rx="4" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
+  <text x="140" y="407" text-anchor="middle" font-size="10" fill="#92400e">Document 5</text>
+  <path d="M 240 200 Q 260 200 260 190 Q 260 175 280 175 L 370 175" stroke="#9333ea" stroke-width="1.5" fill="none" stroke-dasharray="5,3" marker-end="url(#arrow-purple)"/>
+  <text x="310" y="168" text-anchor="middle" font-size="10" fill="#9333ea">Indexing</text>
+  <path d="M 360 190 L 310 175" stroke="#9333ea" stroke-width="1.5" fill="none" stroke-dasharray="5,3" marker-end="url(#arrow-purple)"/>
+  <rect x="700" y="160" width="220" height="130" rx="10" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="810" y="183" text-anchor="middle" font-size="13" fill="#0369a1" font-weight="600">Context Assembly</text>
+  <text x="810" y="200" text-anchor="middle" font-size="11" fill="#6b7280">Query + Retrieved Docs</text>
+  <text x="810" y="218" text-anchor="middle" font-size="11" fill="#6b7280">整合检索结果为上下文</text>
+  <path d="M 660 290 L 700 225" stroke="#16a34a" stroke-width="1.5" fill="none" marker-end="url(#arrow-green)"/>
+  <text x="675" y="258" text-anchor="middle" font-size="10" fill="#16a34a">Top-K Results</text>
+  <path d="M 810 290 L 810 335" stroke="#2563eb" stroke-width="1.5" fill="none" marker-end="url(#arrow-blue)"/>
+  <rect x="670" y="340" width="280" height="80" rx="10" fill="#fef2f2" stroke="#fca5a5" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="810" y="363" text-anchor="middle" font-size="13" fill="#b91c1c" font-weight="600">LLM (Large Language Model)</text>
+  <text x="810" y="380" text-anchor="middle" font-size="11" fill="#6b7280">GPT-4 / Claude / Llama 等</text>
+  <text x="810" y="397" text-anchor="middle" font-size="11" fill="#6b7280">Augmented Generation · 检索增强生成</text>
+  <path d="M 810 420 L 810 465" stroke="#ea580c" stroke-width="1.5" fill="none" marker-end="url(#arrow-orange)"/>
+  <rect x="670" y="470" width="280" height="55" rx="8" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="810" y="493" text-anchor="middle" font-size="13" fill="#047857" font-weight="600">Response</text>
+  <text x="810" y="510" text-anchor="middle" font-size="11" fill="#6b7280">带引用的事实性回答</text>
+  <g transform="translate(40, 460)">
+    <line x1="0" y1="8" x2="30" y2="8" stroke="#2563eb" stroke-width="1.5" marker-end="url(#arrow-blue)"/>
+    <text x="36" y="12" fill="#6b7280" font-size="11">Query flow</text>
+    <line x1="0" y1="24" x2="30" y2="24" stroke="#16a34a" stroke-width="1.5" marker-end="url(#arrow-green)"/>
+    <text x="36" y="28" fill="#6b7280" font-size="11">Retrieval flow</text>
+    <line x1="0" y1="40" x2="30" y2="40" stroke="#9333ea" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrow-purple)"/>
+    <text x="36" y="44" fill="#6b7280" font-size="11">Indexing flow</text>
+    <line x1="0" y1="56" x2="30" y2="56" stroke="#ea580c" stroke-width="1.5" marker-end="url(#arrow-orange)"/>
+    <text x="36" y="60" fill="#6b7280" font-size="11">Response flow</text>
+  </g>
+</svg>
